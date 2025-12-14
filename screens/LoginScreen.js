@@ -68,16 +68,52 @@ export default function LoginScreen() {
             placeholderTextColor="#6B7280"
           />
 
-          <TouchableOpacity>
-            <Text>Forgot Password?</Text>
+          <TouchableOpacity
+            style={{
+              alignItems: "flex-end",
+              marginBottom: 20,
+            }}
+          >
+            <Text
+              style={{
+                color: "#374151",
+              }}
+            >
+              Forgot Password?
+            </Text>
           </TouchableOpacity>
 
-          <TouchableOpacity>
-            <Text>Login</Text>
+          <TouchableOpacity
+            style={{
+              paddingVertical: 12,
+              backgroundColor: "#facc15",
+              borderRadius: 12,
+            }}
+          >
+            <Text
+              style={{
+                fontSize: 20,
+                fontWeight: "700",
+                textAlign: "center",
+                color: "#374151",
+              }}
+            >
+              Login
+            </Text>
           </TouchableOpacity>
         </View>
 
-        <Text>Or</Text>
+        <Text
+          style={{
+            fontSize: 20,
+            color: "#374151",
+            fontWeight: "700",
+            textAlign: "center",
+            paddingVertical: 20,
+          }}
+        >
+          Or
+        </Text>
 
         <View
           style={{
@@ -130,23 +166,23 @@ export default function LoginScreen() {
           style={{
             flexDirection: "row",
             justifyContent: "center",
-            marginTop: 28, // mt-7 (7 * 4 = 28)
+            marginTop: 28,
           }}
         >
           <Text
             style={{
-              color: "#6b7280", // gray-500
+              color: "#6b7280",
               fontWeight: "600",
             }}
           >
             Don't have an account?
           </Text>
 
-          <TouchableOpacity onPress={() => navigation.navigate("Signup")}>
+          <TouchableOpacity onPress={() => navigation.navigate("SignUp")}>
             <Text
               style={{
                 fontWeight: "600",
-                color: "#eab308", // yellow-500
+                color: "#eab308",
                 marginLeft: 4,
               }}
             >
@@ -180,13 +216,13 @@ const styles = StyleSheet.create({
   },
   label: {
     color: "#374151",
-    marginLeft: 16, // ml-4
+    marginLeft: 16,
     fontSize: 16,
   },
   input: {
-    padding: 16, // p-4
+    padding: 16,
     backgroundColor: "#F3F4F6",
-    color: "#374151", // text-gray-700
-    borderRadius: 16, // rounded-2xl
+    color: "#374151",
+    borderRadius: 16,
   },
 });

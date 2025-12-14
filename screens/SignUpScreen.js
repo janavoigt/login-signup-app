@@ -49,6 +49,14 @@ export default function SignUpScreen() {
         }}
       >
         <View style={{ flexDirection: "column", gap: 8 }}>
+          <Text style={styles.label}>Full Name</Text>
+
+          <TextInput
+            style={[styles.input, { marginBottom: 12 }]}
+            value="john snow"
+            placeholder="Enter your name"
+            placeholderTextColor="#6B7280"
+          />
           <Text style={styles.label}>Email Address</Text>
 
           <TextInput
@@ -68,16 +76,39 @@ export default function SignUpScreen() {
             placeholderTextColor="#6B7280"
           />
 
-          <TouchableOpacity>
-            <Text>Forgot Password?</Text>
-          </TouchableOpacity>
-
-          <TouchableOpacity>
-            <Text>Login</Text>
+          <TouchableOpacity
+            style={{
+              paddingVertical: 12,
+              backgroundColor: "#facc15",
+              borderRadius: 12,
+              marginBottom: 18,
+            }}
+          >
+            <Text
+              style={{
+                fontSize: 18,
+                fontWeight: "700",
+                textAlign: "center",
+                color: "#374151",
+              }}
+            >
+              Login
+            </Text>
           </TouchableOpacity>
         </View>
 
-        <Text>Or</Text>
+        <Text
+          style={{
+            fontSize: 20,
+            color: "#374151",
+            fontWeight: "700",
+            textAlign: "center",
+            paddingVertical: 20,
+            marginBottom: 20,
+          }}
+        >
+          Or
+        </Text>
 
         <View
           style={{
@@ -130,27 +161,27 @@ export default function SignUpScreen() {
           style={{
             flexDirection: "row",
             justifyContent: "center",
-            marginTop: 28, // mt-7 (7 * 4 = 28)
+            marginTop: 28,
           }}
         >
           <Text
             style={{
-              color: "#6b7280", // gray-500
+              color: "#6b7280",
               fontWeight: "600",
             }}
           >
-            Don't have an account?
+            Already have an account?
           </Text>
 
-          <TouchableOpacity onPress={() => navigation.navigate("Signup")}>
+          <TouchableOpacity onPress={() => navigation.navigate("Login")}>
             <Text
               style={{
                 fontWeight: "600",
-                color: "#eab308", // yellow-500
+                color: "#eab308",
                 marginLeft: 4,
               }}
             >
-              Sign Up
+              Log In
             </Text>
           </TouchableOpacity>
         </View>
@@ -170,8 +201,8 @@ const styles = StyleSheet.create({
     flexDirection: "row",
   },
   image: {
-    width: 200,
-    height: 200,
+    width: 165,
+    height: 110,
   },
   buttonBackContainer: {
     width: "100%",
@@ -180,13 +211,14 @@ const styles = StyleSheet.create({
   },
   label: {
     color: "#374151",
-    marginLeft: 16, // ml-4
+    marginLeft: 16,
     fontSize: 16,
   },
   input: {
-    padding: 16, // p-4
+    padding: 16,
     backgroundColor: "#F3F4F6",
-    color: "#374151", // text-gray-700
-    borderRadius: 16, // rounded-2xl
+    color: "#374151",
+    borderRadius: 16,
+    marginBottom: 30,
   },
 });
